@@ -1,0 +1,172 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "sources": [
+      "阶段1-ILOSTAT非正规就业/stage1_sdg0831_check.json",
+      "阶段2-ILOSTAT非正规就业/results.json"
+    ],
+    "values": {
+      "sdg_rows": 3440,
+      "sdg_countries": 234,
+      "fat_rows": 2680,
+      "fat_countries": 130,
+      "panel_cy": 420,
+      "panel_countries": 55,
+      "latest_n": 55,
+      "primary_n": 54,
+      "rho": 0.373,
+      "ci": [
+        0.059,
+        0.633
+      ],
+      "p": 0.0054
+    }
+  },
+  "Figure2": {
+    "sources": [
+      "阶段2-ILOSTAT非正规就业/country_latest_summary.csv",
+      "阶段2-ILOSTAT非正规就业/results.json"
+    ],
+    "values": {
+      "n": 54,
+      "rho": 0.373,
+      "p": 0.0054,
+      "boot95": [
+        0.059,
+        0.633
+      ],
+      "elasticity": 0.231,
+      "elasticity_se": 0.091
+    },
+    "excluded": "South Africa 2024 (exclude_primary = True)"
+  },
+  "Figure3": {
+    "sources": [
+      "阶段2-ILOSTAT非正规就业/results.json"
+    ],
+    "values": [
+      {
+        "label": "Primary: excl. South Africa 2024 (n = 54)",
+        "rho": 0.373,
+        "p": 0.005412,
+        "boot95": [
+          0.059,
+          0.633
+        ],
+        "n": 54
+      },
+      {
+        "label": "Incl. South Africa 2024 (n = 55)",
+        "rho": 0.376,
+        "p": 0.004674,
+        "boot95": [
+          0.075,
+          0.641
+        ],
+        "n": 55
+      },
+      {
+        "label": "Latest year ≥ 2015 (n = 50)",
+        "rho": 0.324,
+        "p": 0.02167,
+        "boot95": [
+          0.007,
+          0.613
+        ],
+        "n": 50
+      },
+      {
+        "label": "Reported coverage only (n = 44)",
+        "rho": 0.33,
+        "p": 0.02875,
+        "boot95": [
+          -0.005,
+          0.637
+        ],
+        "n": 44
+      },
+      {
+        "label": "Injury-only case definition (n = 36)",
+        "rho": 0.171,
+        "p": 0.3191,
+        "boot95": [
+          -0.218,
+          0.53
+        ],
+        "n": 36
+      },
+      {
+        "label": "Excl. disease/commuting cases (n = 43)",
+        "rho": 0.262,
+        "p": 0.09026,
+        "boot95": [
+          -0.094,
+          0.581
+        ],
+        "n": 43
+      },
+      {
+        "label": "Fatality ≤ 10/100,000 (n = 50)",
+        "rho": 0.279,
+        "p": 0.05013,
+        "boot95": [
+          -0.027,
+          0.554
+        ],
+        "n": 50
+      }
+    ]
+  },
+  "Figure4": {
+    "sources": [
+      "阶段2-ILOSTAT非正规就业/results.json"
+    ],
+    "values": [
+      {
+        "label": "All country-years (420 / 55 countries)",
+        "country_years": 420,
+        "countries": 55,
+        "beta": 0.0027561977470238544,
+        "ci95": [
+          -0.0219011555152562,
+          0.02741355100930391
+        ],
+        "p": 0.8274069491161433
+      },
+      {
+        "label": "Excl. South Africa 2024 (419 / 54)",
+        "country_years": 419,
+        "countries": 54,
+        "beta": 0.0027561977470237572,
+        "ci95": [
+          -0.021875937868295375,
+          0.02738833336234289
+        ],
+        "p": 0.8272486787764799
+      },
+      {
+        "label": "≥2010, excl. South Africa (352 / 53)",
+        "country_years": 352,
+        "countries": 53,
+        "beta": -0.020110749589166046,
+        "ci95": [
+          -0.045598600521501664,
+          0.005377101343169568
+        ],
+        "p": 0.12804775288112058
+      },
+      {
+        "label": "≥2015, excl. South Africa (254 / 50)",
+        "country_years": 254,
+        "countries": 50,
+        "beta": -0.024306924057247437,
+        "ci95": [
+          -0.0553125427800947,
+          0.006698694665599834
+        ],
+        "p": 0.13083719086816514
+      }
+    ]
+  }
+}
