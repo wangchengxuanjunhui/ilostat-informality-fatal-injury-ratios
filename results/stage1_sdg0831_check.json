@@ -1,0 +1,118 @@
+{
+  "sdg0831_definition": "Proportion of informal employment in total employment, by sector and sex (ILO, SDG 8.3.1)",
+  "raw": {
+    "sdg_total_rows_all_classif": 57600,
+    "sdg_broad_total_rows": 3440,
+    "sdg_broad_total_countries": 234,
+    "fatality_rows": 2680,
+    "fatality_countries": 130
+  },
+  "classification_dup_note": {
+    "broad_agg_overlap": 1352,
+    "identical_values": 1352,
+    "round004_840_reason": "round-004 用 endswith('): Total') 同时纳入 Broad sector 与 Aggregate 两个 Total 类目，配对行数加倍（840→420），两国类数值全等；主样本应只用 Broad sector: Total。"
+  },
+  "matched_broad": {
+    "country_years": 420,
+    "countries": 55,
+    "year_min": 2002,
+    "year_max": 2025,
+    "ge2010_country_years": 353,
+    "ge2010_countries": 54,
+    "ge2015_country_years": 255,
+    "ge2015_countries": 51
+  },
+  "latest_year_counts": {
+    "2008": 1,
+    "2011": 1,
+    "2012": 1,
+    "2014": 1,
+    "2015": 3,
+    "2016": 2,
+    "2018": 2,
+    "2019": 2,
+    "2020": 2,
+    "2022": 3,
+    "2023": 2,
+    "2024": 12,
+    "2025": 23
+  },
+  "latest_n": 55,
+  "latest_informality_median": 19.2,
+  "latest_informality_iqr": [
+    3.9,
+    55.6
+  ],
+  "latest_fatality_median": 2.71,
+  "latest_informality_source": {
+    "HIES - EU Statistics on Income and Living Conditions": 27,
+    "LFS - Labour Force Survey": 9,
+    "LFS - Continuous Employment Survey": 2,
+    "LFS - National Labour Force Survey": 1,
+    "LFS - Labour Force Sample Survey": 1,
+    "HS - Informal Employment Survey": 1,
+    "LFS - Employment and Unemployment Survey": 1,
+    "LFS - Integrated Household Survey": 1,
+    "LFS - Continuous Household Survey": 1,
+    "LFS - National Employment Survey": 1,
+    "HIES - Labour and Income Panel Survey": 1,
+    "LFS - Employment and Income Survey": 1
+  },
+  "latest_modelled_n": 0,
+  "latest_fatality_source": {
+    "ADM-IR - Insurance Records": 8,
+    "ADM-LIR - Labour Inspectorate Records": 5,
+    "ADM-LIR - State Labour Inspection Records": 2,
+    "ADM - Administrative Records": 2,
+    "ES - Establishment Survey": 1,
+    "ADM-IR - Insurance Records of the Workmen's Compensation Fund": 1,
+    "ADM - Labour Relations Records": 1,
+    "ADM - Register of the compulsory accident insurance": 1,
+    "ADM-IR - Institute of Public Health": 1,
+    "ADM-IR - State Insurance Bank records": 1,
+    "ADM - Social Security Board Records": 1,
+    "ADM-IR - Occupational Accidents and Injuries Records": 1
+  },
+  "latest_fatality_note_indicator": {
+    "Coverage of occupational injuries: Reported injuries | Type of cases of occupational injuries: Cases of occupational inj": 4,
+    "Coverage of occupational injuries: Reported injuries | Type of cases of occupational injuries: Including cases of injury": 7,
+    "Coverage of occupational injuries: Compensated injuries | Type of cases of occupational injuries: Cases of occupational ": 4,
+    "Coverage of occupational injuries: Reported injuries": 3,
+    "Coverage of occupational injuries: Reported injuries | Type of cases of occupational injuries: Including cases of occupa": 3,
+    "(missing)": 3,
+    "Coverage of occupational injuries: Compensated injuries | Type of rate: Incidence rate (per 100'000 persons insured)": 1
+  },
+  "spearman_latest_all": {
+    "n": 55,
+    "rho": 0.376,
+    "p": 0.0047
+  },
+  "spearman_latest_excl_ZA": {
+    "n": 54,
+    "rho": 0.373,
+    "p": 0.0054
+  },
+  "income_counts_latest": {
+    "High income": 34,
+    "Upper middle income": 15,
+    "Lower middle income": 6
+  },
+  "mapped_8": {
+    "Egypt": "Lower middle income",
+    "Kyrgyzstan": "Lower middle income",
+    "Republic of Korea": "High income",
+    "Occupied Palestinian Territory": "Lower middle income",
+    "Türkiye": "Upper middle income",
+    "Republic of Moldova": "Upper middle income",
+    "Slovakia": "High income",
+    "Bolivia, Plurinational State of": "Lower middle income"
+  },
+  "south_africa_latest": [
+    {
+      "yr": 2024,
+      "obs_value_inf": 34.815,
+      "obs_value_fat": 556.992,
+      "note_indicator.label_fat": "Coverage of occupational injuries: Reported injuries | Type of cases of occupational injuries: Including cases of occupational disease and cases of injury due to commuting accidents"
+    }
+  ]
+}
