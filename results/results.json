@@ -1,0 +1,474 @@
+{
+  "generated": "2026-12-22",
+  "data_sources": {
+    "sdg0831": "ILOSTAT SDG 8.3.1 Proportion of informal employment in total employment (%) — Broad sector: Total, sex Total",
+    "fatality": "ILOSTAT Fatal occupational injuries per 100'000 workers — sex Total, Migrant status Total",
+    "income": "World Bank country income groups (cached 2026-12-22)"
+  },
+  "sample": {
+    "panel_country_years": 420,
+    "panel_countries": 55,
+    "panel_year_min": 2002,
+    "panel_year_max": 2025,
+    "ge2010_country_years": 353,
+    "ge2010_countries": 54,
+    "ge2015_country_years": 255,
+    "ge2015_countries": 51,
+    "latest_n": 55,
+    "latest_year_dist": {
+      "2008": 1,
+      "2011": 1,
+      "2012": 1,
+      "2014": 1,
+      "2015": 3,
+      "2016": 2,
+      "2018": 2,
+      "2019": 2,
+      "2020": 2,
+      "2022": 3,
+      "2023": 2,
+      "2024": 12,
+      "2025": 23
+    },
+    "latest_inf_median": 19.2,
+    "latest_inf_iqr": [
+      3.9,
+      55.6
+    ],
+    "latest_fat_median": 2.71,
+    "latest_fat_iqr": [
+      1.33,
+      4.49
+    ],
+    "panel_coverage": {
+      "Reported": 354,
+      "Compensated": 42,
+      "Unspecified": 24
+    },
+    "panel_case_type": {
+      "injury_only": 213,
+      "unspecified": 108,
+      "commuting": 60,
+      "disease+commuting": 25,
+      "disease": 14
+    },
+    "latest_coverage": {
+      "Reported": 45,
+      "Compensated": 7,
+      "Unspecified": 3
+    },
+    "latest_case_type": {
+      "injury_only": 36,
+      "unspecified": 7,
+      "commuting": 7,
+      "disease+commuting": 4,
+      "disease": 1
+    },
+    "latest_income": {
+      "High income": 34,
+      "Upper middle income": 15,
+      "Lower middle income": 6
+    },
+    "south_africa_2024": [
+      {
+        "country": "South Africa",
+        "year": 2024,
+        "inf": 34.815,
+        "fat": 556.992,
+        "case_type": "disease+commuting"
+      }
+    ]
+  },
+  "cross_section": {
+    "incl_ZA": {
+      "label": "latest year, n=55 incl. South Africa 2024",
+      "n": 55,
+      "rho": 0.376,
+      "p": 0.004674,
+      "boot95": [
+        0.075,
+        0.641
+      ],
+      "pearson_logr": 0.318,
+      "pearson_logp": 0.018,
+      "elasticity_loglog": 0.279,
+      "elasticity_se": 0.114,
+      "ratio_per_doubling": 1.21,
+      "ratio_per_doubling_ci95": [
+        1.04,
+        1.42
+      ]
+    },
+    "primary_excl_ZA": {
+      "label": "latest year, primary: excl. South Africa broad-case 2024",
+      "n": 54,
+      "rho": 0.373,
+      "p": 0.005412,
+      "boot95": [
+        0.059,
+        0.633
+      ],
+      "pearson_logr": 0.331,
+      "pearson_logp": 0.01459,
+      "elasticity_loglog": 0.231,
+      "elasticity_se": 0.091,
+      "ratio_per_doubling": 1.17,
+      "ratio_per_doubling_ci95": [
+        1.04,
+        1.33
+      ]
+    },
+    "excl_ZA_ge2015": {
+      "label": "excl. ZA, latest year >=2015",
+      "n": 50,
+      "rho": 0.324,
+      "p": 0.02167,
+      "boot95": [
+        0.007,
+        0.613
+      ],
+      "pearson_logr": 0.265,
+      "pearson_logp": 0.06313,
+      "elasticity_loglog": 0.177,
+      "elasticity_se": 0.093,
+      "ratio_per_doubling": 1.13,
+      "ratio_per_doubling_ci95": [
+        1.0,
+        1.28
+      ]
+    },
+    "excl_ZA_injury_only": {
+      "label": "excl. ZA, injury-only case definition",
+      "n": 36,
+      "rho": 0.171,
+      "p": 0.3191,
+      "boot95": [
+        -0.218,
+        0.53
+      ],
+      "pearson_logr": 0.118,
+      "pearson_logp": 0.4943,
+      "elasticity_loglog": 0.078,
+      "elasticity_se": 0.114,
+      "ratio_per_doubling": 1.06,
+      "ratio_per_doubling_ci95": [
+        0.9,
+        1.23
+      ]
+    },
+    "excl_ZA_reported": {
+      "label": "excl. ZA, Reported coverage",
+      "n": 44,
+      "rho": 0.33,
+      "p": 0.02875,
+      "boot95": [
+        -0.005,
+        0.637
+      ],
+      "pearson_logr": 0.284,
+      "pearson_logp": 0.06157,
+      "elasticity_loglog": 0.193,
+      "elasticity_se": 0.101,
+      "ratio_per_doubling": 1.14,
+      "ratio_per_doubling_ci95": [
+        1.0,
+        1.31
+      ]
+    },
+    "excl_ZA_no_broad_case": {
+      "label": "excl. ZA, no disease/commuting cases",
+      "n": 43,
+      "rho": 0.262,
+      "p": 0.09026,
+      "boot95": [
+        -0.094,
+        0.581
+      ],
+      "pearson_logr": 0.226,
+      "pearson_logp": 0.1449,
+      "elasticity_loglog": 0.152,
+      "elasticity_se": 0.102,
+      "ratio_per_doubling": 1.11,
+      "ratio_per_doubling_ci95": [
+        0.97,
+        1.28
+      ]
+    },
+    "excl_ZA_fat_le10": {
+      "label": "excl. ZA, fatality <=10/100k",
+      "n": 50,
+      "rho": 0.279,
+      "p": 0.05013,
+      "boot95": [
+        -0.027,
+        0.554
+      ],
+      "pearson_logr": 0.189,
+      "pearson_logp": 0.1889,
+      "elasticity_loglog": 0.116,
+      "elasticity_se": 0.087,
+      "ratio_per_doubling": 1.08,
+      "ratio_per_doubling_ci95": [
+        0.96,
+        1.22
+      ]
+    },
+    "leave_one_country_out": {
+      "min": [
+        "Bolivia, Plurinational State of",
+        0.33914639155497933
+      ],
+      "max": [
+        "Guatemala",
+        0.44220883083859924
+      ],
+      "n_countries": 54
+    }
+  },
+  "income_strata": [
+    {
+      "group": "High income",
+      "n": 34,
+      "inf_median": 4.3,
+      "fat_median": 1.87,
+      "inf_iqr": [
+        3.3,
+        9.1
+      ],
+      "fat_iqr": [
+        1.27,
+        2.97
+      ],
+      "rho": 0.313,
+      "p": 0.07137
+    },
+    {
+      "group": "Upper middle income",
+      "n": 14,
+      "inf_median": 57.4,
+      "fat_median": 4.05,
+      "inf_iqr": [
+        41.1,
+        65.4
+      ],
+      "fat_iqr": [
+        2.45,
+        6.48
+      ],
+      "rho": -0.327,
+      "p": 0.2531
+    },
+    {
+      "group": "Lower middle income",
+      "n": 6,
+      "inf_median": 68.2,
+      "fat_median": 5.05,
+      "inf_iqr": [
+        56.0,
+        84.2
+      ],
+      "fat_iqr": [
+        3.38,
+        10.19
+      ]
+    }
+  ],
+  "coverage_strata": [
+    {
+      "group": "Compensated",
+      "n": 7,
+      "inf_median": 28.1,
+      "fat_median": 4.57
+    },
+    {
+      "group": "Reported",
+      "n": 44,
+      "inf_median": 12.3,
+      "fat_median": 1.95,
+      "rho": 0.33,
+      "p": 0.02875
+    },
+    {
+      "group": "Unspecified",
+      "n": 3,
+      "inf_median": 36.1,
+      "fat_median": 5.4
+    }
+  ],
+  "reference_group_strata": [
+    {
+      "group": "Employees",
+      "n": 16,
+      "inf_median": 55.6,
+      "fat_median": 2.1,
+      "rho": 0.338,
+      "p": 0.2001
+    },
+    {
+      "group": "Insured persons",
+      "n": 14,
+      "inf_median": 5.4,
+      "fat_median": 2.88,
+      "rho": 0.495,
+      "p": 0.07225
+    },
+    {
+      "group": "Unspecified",
+      "n": 24,
+      "inf_median": 21.3,
+      "fat_median": 2.35,
+      "rho": 0.272,
+      "p": 0.1993
+    }
+  ],
+  "panel": {
+    "all": {
+      "label": "all",
+      "country_years": 420,
+      "countries": 55,
+      "rho_pooled": 0.406,
+      "p_pooled": 4.187e-18,
+      "boot95_cluster": [
+        0.122,
+        0.625
+      ],
+      "rho_within_country": 0.193,
+      "p_within": 6.76e-05,
+      "fe_log_log": {
+        "n": 420,
+        "countries": 55,
+        "beta_inf_per_pp": 0.0027561977470238544,
+        "se_cluster": 0.012580282276673498,
+        "t": 0.21908870456225196,
+        "p_cluster": 0.8274069491161433,
+        "ci95": [
+          -0.0219011555152562,
+          0.02741355100930391
+        ],
+        "r2_absorbed_approx": 0.7586066226920888
+      }
+    },
+    "excl_ZA": {
+      "label": "excl_ZA",
+      "country_years": 419,
+      "countries": 54,
+      "rho_pooled": 0.405,
+      "p_pooled": 5.341e-18,
+      "boot95_cluster": [
+        0.114,
+        0.64
+      ],
+      "rho_within_country": 0.193,
+      "p_within": 6.733e-05,
+      "fe_log_log": {
+        "n": 419,
+        "countries": 54,
+        "beta_inf_per_pp": 0.0027561977470237572,
+        "se_cluster": 0.012567416130264863,
+        "t": 0.21931300105407342,
+        "p_cluster": 0.8272486787764799,
+        "ci95": [
+          -0.021875937868295375,
+          0.02738833336234289
+        ],
+        "r2_absorbed_approx": 0.7365742924797374
+      }
+    },
+    "ge2010_excl_ZA": {
+      "label": "ge2010_excl_ZA",
+      "country_years": 352,
+      "countries": 53,
+      "rho_pooled": 0.366,
+      "p_pooled": 1.42e-12,
+      "boot95_cluster": [
+        0.058,
+        0.629
+      ],
+      "rho_within_country": 0.04,
+      "p_within": 0.4582,
+      "fe_log_log": {
+        "n": 352,
+        "countries": 53,
+        "beta_inf_per_pp": -0.020110749589166046,
+        "se_cluster": 0.013004005577722253,
+        "t": -1.5465042266375737,
+        "p_cluster": 0.12804775288112058,
+        "ci95": [
+          -0.045598600521501664,
+          0.005377101343169568
+        ],
+        "r2_absorbed_approx": 0.785041931753746
+      }
+    },
+    "ge2015_excl_ZA": {
+      "label": "ge2015_excl_ZA",
+      "country_years": 254,
+      "countries": 50,
+      "rho_pooled": 0.329,
+      "p_pooled": 7.627e-08,
+      "boot95_cluster": [
+        -0.018,
+        0.604
+      ],
+      "rho_within_country": -0.016,
+      "p_within": 0.7954,
+      "fe_log_log": {
+        "n": 254,
+        "countries": 50,
+        "beta_inf_per_pp": -0.024306924057247437,
+        "se_cluster": 0.015819193225942486,
+        "t": -1.536546378192385,
+        "p_cluster": 0.13083719086816514,
+        "ci95": [
+          -0.0553125427800947,
+          0.006698694665599834
+        ],
+        "r2_absorbed_approx": 0.828774259268922
+      }
+    },
+    "within_influence": {
+      "top5_contributing_countries": [
+        "Finland",
+        "Argentina",
+        "Türkiye",
+        "Mexico",
+        "Cyprus"
+      ],
+      "within_rho_excl_top5": 0.033,
+      "within_p_excl_top5": 0.5352,
+      "n_countries_ge3_years": 41,
+      "top5_within_rho": [
+        {
+          "country": "Finland",
+          "n": 10,
+          "within_prod": 881.7
+        },
+        {
+          "country": "Argentina",
+          "n": 17,
+          "within_prod": 203.5
+        },
+        {
+          "country": "Türkiye",
+          "n": 14,
+          "within_prod": 131.0
+        },
+        {
+          "country": "Mexico",
+          "n": 20,
+          "within_prod": 102.2
+        },
+        {
+          "country": "Cyprus",
+          "n": 8,
+          "within_prod": 48.1
+        }
+      ]
+    }
+  },
+  "exclusions": {
+    "primary": "latest-year cross-section excludes South Africa 2024 (fatality 556.99/100k; case definition includes occupational disease and commuting accidents; >20x every other country)",
+    "south_africa_in_panel": 1,
+    "note": "no other exclusions were applied a priori; sensitivity sets listed above; anomalies in anomaly_list.csv"
+  }
+}
